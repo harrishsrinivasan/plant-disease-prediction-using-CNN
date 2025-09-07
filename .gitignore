@@ -1,0 +1,42 @@
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Docker
+*.pid
+*.seed
+*.out
+*.err
+docker-compose.override.yml
+
+# Model files (large, should not go in GitHub directly)
+trained_model/*.h5
+
+# Streamlit cache
+.streamlit/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
