@@ -1,0 +1,15 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: plant-disease-prediction         # 👈 image name
+    container_name: plant-disease-prediction   # 👈 container name
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./trained_model:/app/trained_model:ro
+      - ./sample_images:/app/sample_images:ro
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+    restart: unless-stopped

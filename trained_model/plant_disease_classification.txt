@@ -1,0 +1,2 @@
+This is where the trained model should be located.
+Run the trained_model_notebook .ipynb file and you will get the .h5 file which will be used to run the streamlit app
